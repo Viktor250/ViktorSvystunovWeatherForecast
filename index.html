@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Прогноз погоди</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Прогноз погоди</h1>
+
+<input type="text" id="cityInput" placeholder="Введіть місто (Kharkiv)">
+<button id="getWeather">Пошук</button>
+
+<div id="loader" class="hidden">Завантаження...</div>
+
+<div id="currentWeather"></div>
+
+<div id="todayChart"></div>
+
+<div id="weeklyForecast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
